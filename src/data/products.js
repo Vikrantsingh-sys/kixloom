@@ -1,8 +1,9 @@
-import p1 from '../assets/p1.webp'; import p1d from '../assets/p1-detail.webp'
-import p2 from '../assets/p2.webp'; import p2d from '../assets/p2-detail.webp'
-import p3 from '../assets/p3.webp'; import p3d from '../assets/p3-detail.webp'
-import p4 from '../assets/p4.webp'; import p4d from '../assets/p4-detail.webp'
-import p5 from '../assets/p5.webp'; import p5d from '../assets/p5-detail.webp'
+import { photo } from './images'
+const p1 = photo('p1'), p1d = photo('p1-detail')
+const p2 = photo('p2'), p2d = photo('p2-detail')
+const p3 = photo('p3'), p3d = photo('p3-detail')
+const p4 = photo('p4'), p4d = photo('p4-detail')
+const p5 = photo('p5'), p5d = photo('p5-detail')
 
 export const PRICE_NOTE = '* Sample prices are placeholders. Edit them in src/data/products.js'
 const spec = (p) => [['Colour', p.color], ['Style', p.style], ['Upper material', 'To be confirmed (edit before launch)'], ['Sole', 'To be confirmed'], ['Presentation', 'Box and dust bag as shown in photos']]

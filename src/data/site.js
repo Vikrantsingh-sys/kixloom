@@ -1,4 +1,4 @@
-import logo from '../assets/logo.webp'
+import { logo } from './images'
 export const SITE = {
   name: 'KIXLOOM', tagline: 'Step Into Style', logo,
   phone: '+91 96254 96634', wa: '919625496634', instagram: 'https://www.instagram.com/kixloom_official/', handle: '@kixloom_official',
